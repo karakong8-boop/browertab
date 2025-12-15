@@ -1,0 +1,110 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(uuid()) @db.Uuid
+  email     String   @unique
+  name      String
+  password  String
+  avatar    String?
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  categories Category[]
+  tags       Tag[]
+
+  @@map("users")
+}
+
+model Category {
+  id       String @id @default(uuid()) @db.Uuid
+  name     String
+  icon     String
+  color    String
+  userId   String @map("user_id") @db.Uuid
+  order    Int    @map("order_index")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  user          User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  subcategories Subcategory[]
+
+  @@map("categories")
+}
+
+model Subcategory {
+  id         String @id @default(uuid()) @db.Uuid
+  name       String
+  categoryId String @map("category_id") @db.Uuid
+  order      Int    @map("order_index")
+  createdAt  DateTime @default(now()) @map("created_at")
+  updatedAt  DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  category  Category   @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  bookmarks Bookmark[]
+
+  @@map("subcategories")
+}
+
+model Bookmark {
+  id            String  @id @default(uuid()) @db.Uuid
+  title         String
+  url           String
+  description   String?
+  favicon       String?
+  subcategoryId String  @map("subcategory_id") @db.Uuid
+  order         Int     @map("order_index")
+  createdAt     DateTime @default(now()) @map("created_at")
+  updatedAt     DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  subcategory Subcategory @relation(fields: [subcategoryId], references: [id], onDelete: Cascade)
+  bookmarkTags BookmarkTag[]
+
+  @@map("bookmarks")
+}
+
+model Tag {
+  id        String   @id @default(uuid()) @db.Uuid
+  name      String   @unique
+  color     String   @default("#6366f1") // 默认主题色
+  userId    String   @map("user_id") @db.Uuid
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  user         User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  bookmarkTags BookmarkTag[]
+
+  @@map("tags")
+}
+
+model BookmarkTag {
+  id         String @id @default(uuid()) @db.Uuid
+  bookmarkId String @map("bookmark_id") @db.Uuid
+  tagId      String @map("tag_id") @db.Uuid
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  // Relations
+  bookmark Bookmark @relation(fields: [bookmarkId], references: [id], onDelete: Cascade)
+  tag      Tag      @relation(fields: [tagId], references: [id], onDelete: Cascade)
+
+  @@unique([bookmarkId, tagId])
+  @@map("bookmark_tags")
+}
+
+// Create indexes for better performance
+// Full-text search index for bookmarks
+// Note: This will be created in a migration file

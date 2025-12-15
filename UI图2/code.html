@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Website Collection Navigation</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: "#6366f1", // Indigo 500
+                        primaryHover: "#4f46e5", // Indigo 600
+                        "background-light": "#f3f4f6", // Gray 100
+                        "background-dark": "#0f172a", // Slate 900
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1e293b", // Slate 800
+                        "border-light": "#e5e7eb", // Gray 200
+                        "border-dark": "#334155", // Slate 700
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                        'xl': "0.75rem",
+                        '2xl': "1rem",
+                    },
+                },
+            },
+        };
+    </script>
+<style>::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1; 
+            border-radius: 4px;
+        }
+        .dark ::-webkit-scrollbar-thumb {
+            background: #475569; 
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8; 
+        }
+        .text-truncate-2 {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-100 font-sans h-screen w-screen overflow-hidden transition-colors duration-200">
+<div class="flex h-full">
+<aside class="w-64 flex-shrink-0 bg-surface-light dark:bg-surface-dark border-r border-border-light dark:border-border-dark flex flex-col justify-between z-20 shadow-xl shadow-gray-200/50 dark:shadow-none">
+<div class="p-6 flex flex-col items-center border-b border-border-light dark:border-border-dark">
+<div class="relative group cursor-pointer">
+<img alt="User Avatar" class="w-20 h-20 rounded-full object-cover border-4 border-primary shadow-md group-hover:opacity-90 transition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHrJ2zBf_ji8oCLcUEEBxmZHzPE1eT9ElOmrDDtt5ABFV61D9NO3U2M3ziRYsf4m2tCFYjHqDlVl4LvrpMWPij7s1Afj91q1hIJK8SNsUezBeBdHVtXqzB1HZ8ewF1pgZb3uTU4-SToIODYuvAUScLNffzbiFprRFrCRDQJHNiUS4yom29qIyvCVb50opC_gfApdIKdfbMK2GxAkXuHnVu9bhc-I0Qi30UW7cwwORL2swSJzUv8bP2pFRmstYpxf3gnaAp5REuRHBd"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-200 bg-black/30 rounded-full">
+<span class="material-icons-round text-white">edit</span>
+</div>
+</div>
+<h2 class="mt-4 font-bold text-lg text-gray-900 dark:text-white">Alex Designer</h2>
+<p class="text-sm text-gray-500 dark:text-gray-400">Pro Account</p>
+</div>
+<nav class="flex-1 overflow-y-auto p-4 space-y-2">
+<div class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2 pl-2">Categories</div>
+<button class="w-full flex items-center gap-3 px-4 py-3 bg-primary text-white rounded-xl shadow-md transition-transform active:scale-95">
+<span class="material-icons-round text-xl">grid_view</span>
+<span class="font-medium">Design Tools</span>
+</button>
+<button class="w-full flex items-center gap-3 px-4 py-3 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700/50 rounded-xl transition-colors">
+<span class="material-icons-round text-xl">code</span>
+<span class="font-medium">Development</span>
+</button>
+<button class="w-full flex items-center gap-3 px-4 py-3 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700/50 rounded-xl transition-colors">
+<span class="material-icons-round text-xl">palette</span>
+<span class="font-medium">Inspiration</span>
+</button>
+<button class="w-full flex items-center gap-3 px-4 py-3 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700/50 rounded-xl transition-colors">
+<span class="material-icons-round text-xl">article</span>
+<span class="font-medium">Blogs &amp; News</span>
+</button>
+<button class="w-full flex items-center gap-3 px-4 py-3 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700/50 rounded-xl transition-colors">
+<span class="material-icons-round text-xl">smart_display</span>
+<span class="font-medium">Media</span>
+</button>
+<button class="w-full flex items-center gap-3 px-4 py-3 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700/50 rounded-xl transition-colors">
+<span class="material-icons-round text-xl">analytics</span>
+<span class="font-medium">Analytics</span>
+</button>
+</nav>
+<div class="p-4 border-t border-border-light dark:border-border-dark">
+<button class="w-full flex items-center justify-center gap-2 px-4 py-3 border-2 border-dashed border-gray-300 dark:border-gray-600 text-gray-500 dark:text-gray-400 hover:border-primary hover:text-primary dark:hover:border-primary dark:hover:text-primary rounded-xl transition-colors">
+<span class="material-icons-round">add</span>
+<span class="font-medium">Add Category</span>
+</button>
+</div>
+</aside>
+<main class="flex-1 flex flex-col relative min-w-0 bg-gray-50 dark:bg-[#0b1120]">
+<header class="pt-8 px-8 pb-4 flex flex-col gap-6 relative shrink-0 z-10">
+<div class="flex items-center justify-between">
+<div>
+<h1 class="text-2xl font-bold text-gray-900 dark:text-white">Design Tools</h1>
+<p class="text-gray-500 dark:text-gray-400 text-sm mt-1">Curated collection of essential design resources</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="p-2.5 rounded-xl bg-white dark:bg-surface-dark border border-gray-200 dark:border-gray-700 text-gray-500 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-slate-700/50 transition shadow-sm" onclick="document.documentElement.classList.toggle('dark')">
+<span class="material-icons-round block dark:hidden">dark_mode</span>
+<span class="material-icons-round hidden dark:block">light_mode</span>
+</button>
+</div>
+</div>
+<div class="relative w-full max-w-full">
+<div class="absolute left-4 top-1/2 -translate-y-1/2 flex items-center pr-3 h-6 z-20 pointer-events-none">
+<span class="material-icons-round text-gray-400 dark:text-gray-500">search</span>
+</div>
+<input class="w-full h-12 pl-12 pr-4 rounded-xl bg-white dark:bg-surface-dark border-0 ring-1 ring-gray-200 dark:ring-gray-700 focus:ring-2 focus:ring-primary text-gray-800 dark:text-white placeholder-gray-400 text-base transition-all shadow-sm" placeholder="Search saved websites..." type="text"/>
+<div class="absolute right-2 top-1/2 -translate-y-1/2 flex items-center gap-2">
+<kbd class="hidden sm:inline-flex items-center gap-1 px-2 py-1 bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded text-xs text-gray-500 dark:text-gray-400 font-sans">
+                ⌘ K
+            </kbd>
+</div>
+</div>
+</header>
+<div class="flex-1 overflow-y-auto px-8 pb-8 z-10">
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-6">
+<div class="group flex flex-col items-center justify-center p-8 rounded-2xl border-2 border-dashed border-primary/30 dark:border-primary/40 bg-indigo-50/30 dark:bg-indigo-900/10 hover:border-primary dark:hover:border-primary hover:bg-indigo-50 dark:hover:bg-indigo-900/20 transition duration-200 cursor-pointer min-h-[280px]">
+<div class="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+<span class="material-icons-round text-primary text-3xl">add</span>
+</div>
+<h3 class="font-bold text-gray-900 dark:text-white text-lg mb-2">Add New Website</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 text-center max-w-[200px]">Save a URL to your collection to read later or categorize.</p>
+</div>
+<div class="group bg-surface-light dark:bg-surface-dark rounded-2xl shadow-sm border border-border-light dark:border-border-dark hover:shadow-xl hover:-translate-y-1 transition duration-300 cursor-pointer flex flex-col overflow-hidden h-full min-h-[280px]">
+<div class="bg-orange-50 dark:bg-orange-900/20 h-32 flex items-center justify-center relative border-b border-orange-100 dark:border-orange-900/30">
+<div class="w-16 h-16 rounded-xl bg-orange-100 dark:bg-orange-800 flex items-center justify-center text-orange-600 dark:text-orange-200 shadow-sm relative z-10 group-hover:scale-110 transition-transform duration-300">
+<span class="material-icons-round text-4xl">grid_goldenratio</span>
+</div>
+<div class="absolute -bottom-8 -right-8 w-24 h-24 bg-orange-200/50 dark:bg-orange-700/20 rounded-full blur-2xl"></div>
+</div>
+<div class="p-5 flex flex-col flex-1">
+<div class="flex gap-2 mb-3">
+<span class="px-2 py-0.5 rounded-md bg-gray-100 dark:bg-gray-800 text-xs font-medium text-gray-500 dark:text-gray-400 border border-gray-200 dark:border-gray-700">Design</span>
+<span class="px-2 py-0.5 rounded-md bg-gray-100 dark:bg-gray-800 text-xs font-medium text-gray-500 dark:text-gray-400 border border-gray-200 dark:border-gray-700">Inspiration</span>
+</div>
+<h3 class="font-bold text-lg text-gray-900 dark:text-white group-hover:text-primary transition-colors mb-2">Dribbble</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 leading-relaxed text-truncate-2 flex-1">
+            The leading destination to find &amp; showcase creative work and home to the world's best design professionals.
+        </p>
+<div class="mt-4 pt-4 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<div class="flex items-center gap-2 text-xs text-gray-400">
+<img alt="icon" class="w-4 h-4 rounded-sm opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZPGwj2WQ67-WHhn4TPA1r8zmBqZ7dBqYb5gfmLYMoYIzPzStB8wtaev7veSNmWDho-5WtTom-nKsXxgSgsOQJh8V7kzLiJalaRRohFibznV_HNlGpJ0MlZtN5QnchMP1quq0d38RrIGpgvf6EQcceCk9WY9xzwNwgTR7BTdxTbJpcp13poASGaPtbK0I6jKe8a4D4_R01D_1XjdfL1AjWi-qHC8E2iM2qgW2B45-wEHryA4p92SPjiPDBZ3DSv7wdDRF3Vxe-IQB1"/>
+<span>dribbble.com</span>
+</div>
+<span class="text-xs text-gray-400">2h ago</span>
+</div>
+</div>
+</div>
+<div class="group bg-surface-light dark:bg-surface-dark rounded-2xl shadow-sm border border-border-light dark:border-border-dark hover:shadow-xl hover:-translate-y-1 transition duration-300 cursor-pointer flex flex-col overflow-hidden h-full min-h-[280px]">
+<div class="bg-blue-50 dark:bg-blue-900/20 h-32 flex items-center justify-center relative border-b border-blue-100 dark:border-blue-900/30">
+<div class="w-16 h-16 rounded-xl bg-blue-100 dark:bg-blue-800 flex items-center justify-center text-blue-600 dark:text-blue-200 shadow-sm relative z-10 group-hover:scale-110 transition-transform duration-300">
+<span class="material-icons-round text-4xl">brush</span>
+</div>
+<div class="absolute -bottom-8 -left-8 w-24 h-24 bg-blue-200/50 dark:bg-blue-700/20 rounded-full blur-2xl"></div>
+</div>
+<div class="p-5 flex flex-col flex-1">
+<div class="flex gap-2 mb-3">
+<span class="px-2 py-0.5 rounded-md bg-gray-100 dark:bg-gray-800 text-xs font-medium text-gray-500 dark:text-gray-400 border border-gray-200 dark:border-gray-700">Portfolio</span>
+</div>
+<h3 class="font-bold text-lg text-gray-900 dark:text-white group-hover:text-primary transition-colors mb-2">Behance</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 leading-relaxed text-truncate-2 flex-1">
+            Showcase creative work, discover creative work. The world's largest creative network for showcasing and discovering creative work.
+        </p>
+<div class="mt-4 pt-4 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<div class="flex items-center gap-2 text-xs text-gray-400">
+<img alt="icon" class="w-4 h-4 rounded-sm opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9f4GdiQXy87h8VBilM2Z_HPFkOnOIP6mZyyOkPsk_MsaF40AIA1jOYfIf6S-mkHhVWmho37z9B-UWuubfHXMXJteQxOK0RW3okbNzFVwKDaxMuNfgWBsiUSHfb5NpQMwGOyhtR-wdo8j9gm5bX6HWN_fzenU54Kp_Fsx_38fOKsnShNVVQulEO6kqTLbiPQZi47ac-H-dnaoGF8wXfdMsX630473L_vohovzIynDucbaN9ZDdy3y3ewFud_HBrFFm960QDUJLoivR"/>
+<span>behance.net</span>
+</div>
+<span class="text-xs text-gray-400">1d ago</span>
+</div>
+</div>
+</div>
+<div class="group bg-surface-light dark:bg-surface-dark rounded-2xl shadow-sm border border-border-light dark:border-border-dark hover:shadow-xl hover:-translate-y-1 transition duration-300 cursor-pointer flex flex-col overflow-hidden h-full min-h-[280px]">
+<div class="bg-purple-50 dark:bg-purple-900/20 h-32 flex items-center justify-center relative border-b border-purple-100 dark:border-purple-900/30">
+<div class="w-16 h-16 rounded-xl bg-purple-100 dark:bg-purple-800 flex items-center justify-center text-purple-600 dark:text-purple-200 shadow-sm relative z-10 group-hover:scale-110 transition-transform duration-300">
+<span class="material-icons-round text-4xl">layers</span>
+</div>
+<div class="absolute -top-8 -right-8 w-24 h-24 bg-purple-200/50 dark:bg-purple-700/20 rounded-full blur-2xl"></div>
+</div>
+<div class="p-5 flex flex-col flex-1">
+<div class="flex gap-2 mb-3">
+<span class="px-2 py-0.5 rounded-md bg-gray-100 dark:bg-gray-800 text-xs font-medium text-gray-500 dark:text-gray-400 border border-gray-200 dark:border-gray-700">Tool</span>
+<span class="px-2 py-0.5 rounded-md bg-gray-100 dark:bg-gray-800 text-xs font-medium text-gray-500 dark:text-gray-400 border border-gray-200 dark:border-gray-700">Collaboration</span>
+</div>
+<h3 class="font-bold text-lg text-gray-900 dark:text-white group-hover:text-primary transition-colors mb-2">Figma</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 leading-relaxed text-truncate-2 flex-1">
+            Collaborative interface design tool. The collaborative interface design tool. Build better products as a team.
+        </p>
+<div class="mt-4 pt-4 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<div class="flex items-center gap-2 text-xs text-gray-400">
+<img alt="icon" class="w-4 h-4 rounded-sm opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7Q5mibHBupQCzOWoFZU8wMAzZ9AVRb4t-HApt4v3s06MVWLnWMCGN_g58knVpVpTiTIIrKIx7mgKb-GpRDOTKuZ_DpXcrhXJSUh5cDoROMod2UT5r_kZ1jmQilS7t-p-Z4QaXrhj_XQ8gIMS6XZDryAIsPsxSbo0GI90wu4h9vkdZsfLfWRIUeywcQvxnOgqib2arC57xuTGjOe_gSXFXIlRnTthS1J3I9MUZ_iOkRqJXMuFAaHyaY6KW5rVuPkn9nCrlBgMj0vd2"/>
+<span>figma.com</span>
+</div>
+<span class="text-xs text-gray-400">3d ago</span>
+</div>
+</div>
+</div>
+<div class="group bg-surface-light dark:bg-surface-dark rounded-2xl shadow-sm border border-border-light dark:border-border-dark hover:shadow-xl hover:-translate-y-1 transition duration-300 cursor-pointer flex flex-col overflow-hidden h-full min-h-[280px]">
+<div class="bg-pink-50 dark:bg-pink-900/20 h-32 flex items-center justify-center relative border-b border-pink-100 dark:border-pink-900/30">
+<div class="w-16 h-16 rounded-xl bg-pink-100 dark:bg-pink-800 flex items-center justify-center text-pink-600 dark:text-pink-200 shadow-sm relative z-10 group-hover:scale-110 transition-transform duration-300">
+<span class="material-icons-round text-4xl">camera_alt</span>
+</div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-32 h-32 bg-pink-200/30 dark:bg-pink-700/10 rounded-full blur-xl"></div>
+</div>
+<div class="p-5 flex flex-col flex-1">
+<div class="flex gap-2 mb-3">
+<span class="px-2 py-0.5 rounded-md bg-gray-100 dark:bg-gray-800 text-xs font-medium text-gray-500 dark:text-gray-400 border border-gray-200 dark:border-gray-700">Photos</span>
+<span class="px-2 py-0.5 rounded-md bg-gray-100 dark:bg-gray-800 text-xs font-medium text-gray-500 dark:text-gray-400 border border-gray-200 dark:border-gray-700">Stock</span>
+</div>
+<h3 class="font-bold text-lg text-gray-900 dark:text-white group-hover:text-primary transition-colors mb-2">Unsplash</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 leading-relaxed text-truncate-2 flex-1">
+            Beautiful, free images and photos that you can download and use for any project. Better than any royalty free or stock photos.
+        </p>
+<div class="mt-4 pt-4 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<div class="flex items-center gap-2 text-xs text-gray-400">
+<img alt="icon" class="w-4 h-4 rounded-sm opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu5yRTJMSv_kA2vEluCvc3xw1q5AknagqxnS7g7f5Uo-sBS0JFD75CR4C5CucpdxRlqfHG7v-mg2iuZ_5W1FF6tFztVYP1sERPxGAsNL--W_aRDGSf1-sCqkZ4fSlFLFOoHfu6k7j59kuibOup7x3hIOrKs6KW4sC7UOw7GKo0VtGVwS3Zjlux-SLYlT31vUGJY-oaAyGlt-cltJg-XGuF89Pvfkz70e6r8IGOrTl8qeLaOSCk-2eQFnAkzfYSiSPlPnpEHdURyfO0"/>
+<span>unsplash.com</span>
+</div>
+<span class="text-xs text-gray-400">5d ago</span>
+</div>
+</div>
+</div>
+<div class="group bg-surface-light dark:bg-surface-dark rounded-2xl shadow-sm border border-border-light dark:border-border-dark hover:shadow-xl hover:-translate-y-1 transition duration-300 cursor-pointer flex flex-col overflow-hidden h-full min-h-[280px]">
+<div class="bg-green-50 dark:bg-green-900/20 h-32 flex items-center justify-center relative border-b border-green-100 dark:border-green-900/30">
+<div class="w-16 h-16 rounded-xl bg-green-100 dark:bg-green-800 flex items-center justify-center text-green-600 dark:text-green-200 shadow-sm relative z-10 group-hover:scale-110 transition-transform duration-300">
+<span class="material-icons-round text-4xl">font_download</span>
+</div>
+<div class="absolute -bottom-4 right-4 w-16 h-16 bg-green-200/40 dark:bg-green-700/20 rounded-full blur-xl"></div>
+</div>
+<div class="p-5 flex flex-col flex-1">
+<div class="flex gap-2 mb-3">
+<span class="px-2 py-0.5 rounded-md bg-gray-100 dark:bg-gray-800 text-xs font-medium text-gray-500 dark:text-gray-400 border border-gray-200 dark:border-gray-700">Typography</span>
+</div>
+<h3 class="font-bold text-lg text-gray-900 dark:text-white group-hover:text-primary transition-colors mb-2">Google Fonts</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 leading-relaxed text-truncate-2 flex-1">
+            Making the web more beautiful, fast, and open through great typography. Robust library of open source fonts.
+        </p>
+<div class="mt-4 pt-4 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<div class="flex items-center gap-2 text-xs text-gray-400">
+<img alt="icon" class="w-4 h-4 rounded-sm opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCD2C7iylYaYz5e75NhaOLkWZ-nYHrl1SR8-XHtEWY8xdUHmahIXSQUb71R81NSMJwvOPnqzijFoFuitao82iiv1OQWi7KNyOyqdFj2aejZ6i7G5u1hPXDcIGh0xpVnnZ42SYxONNnW49ueLwfM-5K9UiNCn-h5cyK4rYnf1NPkYii4J6he4UnZs62IwFhXduJmJkMJ9NEFu0uMQxVea3l9riLazOARqNzuKxs5bMhgc8LLtfkkwc9Vs3U5vCRDN3aTMZvJXmrTph0"/>
+<span>fonts.google.com</span>
+</div>
+<span class="text-xs text-gray-400">1w ago</span>
+</div>
+</div>
+</div>
+<div class="group bg-surface-light dark:bg-surface-dark rounded-2xl shadow-sm border border-border-light dark:border-border-dark hover:shadow-xl hover:-translate-y-1 transition duration-300 cursor-pointer flex flex-col overflow-hidden h-full min-h-[280px]">
+<div class="bg-teal-50 dark:bg-teal-900/20 h-32 flex items-center justify-center relative border-b border-teal-100 dark:border-teal-900/30">
+<div class="w-16 h-16 rounded-xl bg-teal-100 dark:bg-teal-800 flex items-center justify-center text-teal-600 dark:text-teal-200 shadow-sm relative z-10 group-hover:scale-110 transition-transform duration-300">
+<span class="material-icons-round text-4xl">contrast</span>
+</div>
+<div class="absolute left-4 top-4 w-12 h-12 bg-teal-200/40 dark:bg-teal-700/20 rounded-full blur-xl"></div>
+</div>
+<div class="p-5 flex flex-col flex-1">
+<div class="flex gap-2 mb-3">
+<span class="px-2 py-0.5 rounded-md bg-gray-100 dark:bg-gray-800 text-xs font-medium text-gray-500 dark:text-gray-400 border border-gray-200 dark:border-gray-700">Colors</span>
+</div>
+<h3 class="font-bold text-lg text-gray-900 dark:text-white group-hover:text-primary transition-colors mb-2">Coolors</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 leading-relaxed text-truncate-2 flex-1">
+            The super fast color schemes generator. Create the perfect palette or get inspired by thousands of beautiful color schemes.
+        </p>
+<div class="mt-4 pt-4 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<div class="flex items-center gap-2 text-xs text-gray-400">
+<img alt="icon" class="w-4 h-4 rounded-sm opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQQOVHg0ZSh3JwDd_0GL4EyCd90MKJe0TAgeEmOr7wvXEdnobqzEFpJaR7BD2Yzr1MmLa0rlT4ROf5sFGHTYg4hGzAeIsTjcm4nHyQptJzPmENU-2i4fdE2BVc4wLHDqsKAqQplq5LTW8wD4wpVYtSdqWUp6S9q_L9We4jsbk1HnFg70clwMk5yc9Eyb6f2aq1-hQAdX6NXsNkDXI1IJFWUs8phR-wgZAuR6Gx06DVzRfk_uu4np8Bf9K1DVYUeLOA5BO4g4ugWHok"/>
+<span>coolors.co</span>
+</div>
+<span class="text-xs text-gray-400">2w ago</span>
+</div>
+</div>
+</div>
+<div class="group bg-surface-light dark:bg-surface-dark rounded-2xl shadow-sm border border-border-light dark:border-border-dark hover:shadow-xl hover:-translate-y-1 transition duration-300 cursor-pointer flex flex-col overflow-hidden h-full min-h-[280px]">
+<div class="bg-red-50 dark:bg-red-900/20 h-32 flex items-center justify-center relative border-b border-red-100 dark:border-red-900/30">
+<div class="w-16 h-16 rounded-xl bg-red-100 dark:bg-red-800 flex items-center justify-center text-red-600 dark:text-red-200 shadow-sm relative z-10 group-hover:scale-110 transition-transform duration-300">
+<span class="material-icons-round text-4xl">pinterest</span>
+</div>
+<div class="absolute top-0 right-0 w-24 h-24 bg-red-200/40 dark:bg-red-700/20 rounded-bl-full blur-2xl"></div>
+</div>
+<div class="p-5 flex flex-col flex-1">
+<div class="flex gap-2 mb-3">
+<span class="px-2 py-0.5 rounded-md bg-gray-100 dark:bg-gray-800 text-xs font-medium text-gray-500 dark:text-gray-400 border border-gray-200 dark:border-gray-700">Discovery</span>
+</div>
+<h3 class="font-bold text-lg text-gray-900 dark:text-white group-hover:text-primary transition-colors mb-2">Pinterest</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 leading-relaxed text-truncate-2 flex-1">
+            Visual discovery engine for finding ideas like recipes, home and style inspiration, and more.
+        </p>
+<div class="mt-4 pt-4 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<div class="flex items-center gap-2 text-xs text-gray-400">
+<img alt="icon" class="w-4 h-4 rounded-sm opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKQHGZ7vAZ50inGVcsa6V0f3sQiwlL8koh3jXyaiT-PyGrOGso4W35fPuD0-y3B5Sh95loTC9ehNa9x_y8gfkCzCKu3z7BCS3-Z0nAjbZNxdoI2XVanqi5KoB4bvBygPVE90Kdw3D_VekibyhdzwXTrhlG-21xazPgJsrtf2NvZLQ5GdpEQb0dORkJ2PbkG7Pka78v5ls6F9qVXoa7-COtOFZLC6AYlhhtPvwRhQgUPDBcNClXZ6N6ZVB0Fge5svjL422dh-Kfr-VT"/>
+<span>pinterest.com</span>
+</div>
+<span class="text-xs text-gray-400">1mo ago</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<footer class="bg-surface-light dark:bg-surface-dark border-t border-border-light dark:border-border-dark p-4 shrink-0 z-10 relative">
+<div class="flex items-center gap-4">
+<span class="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wide shrink-0 hidden sm:block">Subcategories:</span>
+<div class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar flex-1">
+<button class="px-4 py-1.5 rounded-full bg-primary/10 text-primary border border-primary/20 text-sm font-medium hover:bg-primary hover:text-white transition whitespace-nowrap">
+                            UI Kits
+                        </button>
+<button class="px-4 py-1.5 rounded-full bg-transparent border border-gray-300 dark:border-gray-600 text-gray-600 dark:text-gray-300 text-sm font-medium hover:border-primary hover:text-primary dark:hover:border-primary dark:hover:text-primary transition whitespace-nowrap">
+                            Illustrations
+                        </button>
+<button class="px-4 py-1.5 rounded-full bg-transparent border border-gray-300 dark:border-gray-600 text-gray-600 dark:text-gray-300 text-sm font-medium hover:border-primary hover:text-primary dark:hover:border-primary dark:hover:text-primary transition whitespace-nowrap">
+                            Icons
+                        </button>
+<button class="px-4 py-1.5 rounded-full bg-transparent border border-gray-300 dark:border-gray-600 text-gray-600 dark:text-gray-300 text-sm font-medium hover:border-primary hover:text-primary dark:hover:border-primary dark:hover:text-primary transition whitespace-nowrap">
+                            Typography
+                        </button>
+<button class="px-4 py-1.5 rounded-full bg-transparent border border-gray-300 dark:border-gray-600 text-gray-600 dark:text-gray-300 text-sm font-medium hover:border-primary hover:text-primary dark:hover:border-primary dark:hover:text-primary transition whitespace-nowrap">
+                            Stock Photos
+                        </button>
+<button class="w-8 h-8 flex items-center justify-center rounded-full border border-dashed border-gray-400 text-gray-400 hover:text-primary hover:border-primary transition shrink-0">
+<span class="material-icons-round text-sm">add</span>
+</button>
+</div>
+</div>
+</footer>
+</main>
+</div>
+</body></html>
